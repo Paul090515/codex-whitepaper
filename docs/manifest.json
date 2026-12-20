@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "date": "2026-12-20",
+  "chapters": 20,
+  "coverIcon": "assets/codex.svg",
+  "contentsEntries": 20,
+  "hanCharacters": 12642,
+  "figures": 20,
+  "prompts": 23,
+  "sourceUrls": 34,
+  "htmlBytes": 268434,
+  "sections": [
+    {
+      "title": "从哪里打开 Codex",
+      "id": "task-1",
+      "file": "01.md"
+    },
+    {
+      "title": "选对项目文件夹",
+      "id": "task-2",
+      "file": "02.md"
+    },
+    {
+      "title": "写出能验收的指令",
+      "id": "task-3",
+      "file": "03.md"
+    },
+    {
+      "title": "看懂权限请求",
+      "id": "task-4",
+      "file": "04.md"
+    },
+    {
+      "title": "接着上次的任务做",
+      "id": "task-5",
+      "file": "05.md"
+    },
+    {
+      "title": "修好手机上的活动页",
+      "id": "task-6",
+      "file": "06.md"
+    },
+    {
+      "title": "核对八条预约记录",
+      "id": "task-7",
+      "file": "07.md"
+    },
+    {
+      "title": "查清免运费的临界值",
+      "id": "task-8",
+      "file": "08.md"
+    },
+    {
+      "title": "审查一次代码修改",
+      "id": "task-9",
+      "file": "09.md"
+    },
+    {
+      "title": "发布到 GitHub Pages",
+      "id": "task-10",
+      "file": "10.md"
+    },
+    {
+      "title": "从终端启动 CLI",
+      "id": "task-11",
+      "file": "11.md"
+    },
+    {
+      "title": "在编辑器里看差异",
+      "id": "task-12",
+      "file": "12.md"
+    },
+    {
+      "title": "写好 AGENTS.md",
+      "id": "task-13",
+      "file": "13.md"
+    },
+    {
+      "title": "把固定流程写成技能",
+      "id": "task-14",
+      "file": "14.md"
+    },
+    {
+      "title": "连接插件与 MCP",
+      "id": "task-15",
+      "file": "15.md"
+    },
+    {
+      "title": "用工作树试另一版",
+      "id": "task-16",
+      "file": "16.md"
+    },
+    {
+      "title": "让多个代理分工",
+      "id": "task-17",
+      "file": "17.md"
+    },
+    {
+      "title": "安排每周自动检查",
+      "id": "task-18",
+      "file": "18.md"
+    },
+    {
+      "title": "选择模型和查看用量",
+      "id": "task-19",
+      "file": "19.md"
+    },
+    {
+      "title": "任务卡住了怎么办",
+      "id": "task-20",
+      "file": "20.md"
+    }
+  ]
+}
