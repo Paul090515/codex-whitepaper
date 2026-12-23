@@ -1,5 +1,7 @@
 # Codex 使用说明白皮书
 
+<img src="assets/brand.svg" alt="Codex 图标" width="88" height="88">
+
 初版 · 1.0 · 桌面端 · CLI · IDE · 云端 · 2026 年 12 月 20 日核查
 
 ## 从一个看得见的结果开始
